@@ -1,0 +1,9 @@
+# 构建产物
+build/
+*.apk
+
+# 本地签名与离线依赖，不提交
+debug.keystore
+*.jks
+*.keystore
+lib/d8.jar
